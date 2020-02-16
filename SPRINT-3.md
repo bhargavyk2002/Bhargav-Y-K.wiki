@@ -2,6 +2,9 @@
 ### LED:
 ![LED](https://user-images.githubusercontent.com/60025609/74602429-610dc980-50ce-11ea-951e-d373e7360a4f.png)
 
+### IR SENSOR:
+![IR SENSOR](https://user-images.githubusercontent.com/60025609/74602480-de393e80-50ce-11ea-92a9-b810f51a7b9a.png)
+
 ### OBSTACLES SENSING:
  ![OBSTACLES SENSING](https://user-images.githubusercontent.com/60025609/74602506-3d974e80-50cf-11ea-90fe-3a5723a0360c.png)
 ## CIRCUIT DIAGRAM:
