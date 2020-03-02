@@ -20,4 +20,4 @@
 
 ## FLOW CHART:
 
-![Flow chart](https://user-images.githubusercontent.com/60025609/74606111-b4464300-50f3-11ea-84e6-0a68591eb369.png)
+![flow chart](https://user-images.githubusercontent.com/60025609/75668300-2182d800-5c9f-11ea-9291-06eac15743e2.jpg)
