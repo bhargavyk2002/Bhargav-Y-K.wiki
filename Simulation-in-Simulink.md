@@ -1,3 +1,5 @@
 ## Controlling of DC motor:
 
-![https://github.com/bhargavyk2002/Bhargav-Y-K/issues/8](https://github.com/bhargavyk2002/Bhargav-Y-K/issues/8)
+![https://user-images.githubusercontent.com/60025609/79346906-8e50e980-7f50-11ea-95ee-777b9905621c.jpg](https://user-images.githubusercontent.com/60025609/79346906-8e50e980-7f50-11ea-95ee-777b9905621c.jpg)
+
+
